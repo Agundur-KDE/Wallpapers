@@ -2,7 +2,7 @@
 
 Free 4K desktop wallpapers (3840×2160) for **KDE Plasma**, **Linux**, and general
 desktop use — built by [Agundur](https://www.agundur.de). Each wallpaper is a
-ready-to-use PNG at full 4K resolution, no upscaling. South Pole and Christmas Tux
+ready-to-use PNG at full 4K resolution, no upscaling. Southern Lights and Chrsitmas-Tux
 also include 5K (5120×2880) versions for high-density displays.
 
 💬 [Vote for your favorite](https://github.com/Agundur-KDE/Wallpapers/discussions/1) · 💡 [Suggest a new motif](https://github.com/Agundur-KDE/Wallpapers/discussions/2)
@@ -37,8 +37,8 @@ also include 5K (5120×2880) versions for high-density displays.
 
 | | | | |
 |---|---|---|---|
-| ![KDE Universe 4K wallpaper](previews/kde-universe-4k-preview.jpg) | ![Giordano Bruno II 4K wallpaper](previews/giordano-bruno-ii-4k-preview.jpg) | ![South Pole 4K wallpaper](previews/south-pole-4k-preview.jpg) | ![Christmas Tux 4K wallpaper](previews/christmas-tux-4k-preview.jpg) |
-| [`kde-universe-4k.png`](kde-universe-4k.png) | [`giordano-bruno-ii-4k.png`](giordano-bruno-ii-4k.png) | [4K](south-pole-4k.png) · [5K / Retina](south-pole-5k.png) | [4K](christmas-tux-4k.png) · [5K / Retina](christmas-tux-5k.png) |
+| ![KDE Universe 4K wallpaper](previews/kde-universe-4k-preview.jpg) | ![Giordano Bruno II 4K wallpaper](previews/giordano-bruno-ii-4k-preview.jpg) | ![Southern Lights 4K wallpaper](previews/south-pole-4k-preview.jpg) | ![Chrsitmas-Tux 4K wallpaper](previews/christmas-tux-4k-preview.jpg) |
+| [`kde-universe-4k.png`](kde-universe-4k.png) | [`giordano-bruno-ii-4k.png`](giordano-bruno-ii-4k.png) | **Southern Lights**<br>[4K](south-pole-4k.png) · [5K / Retina](south-pole-5k.png) | **Chrsitmas-Tux**<br>[4K](christmas-tux-4k.png) · [5K / Retina](christmas-tux-5k.png) |
 
 ## Wallpapers
 
@@ -260,7 +260,7 @@ Garamond, top right.
 - Resolution: 3840×2160
 - License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-### South Pole
+### Southern Lights
 
 A penguin perched on crystalline Antarctic ice beneath sweeping purple,
 blue, and golden auroras, with open night sky on the left for desktop icons.
@@ -271,7 +271,7 @@ downsampled from the original artwork without upscaling.
 - High-density version: [south-pole-5k.png](south-pole-5k.png) — 5120×2880
 - License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-### Christmas Tux
+### Chrsitmas-Tux
 
 Tux in a red Santa hat sits beside snow-dusted fir branches, with dark space on
 the left for desktop icons and a subtle `Agundur.de` watermark in the top right.
